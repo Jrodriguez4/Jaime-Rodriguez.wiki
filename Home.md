@@ -1,2 +1,2 @@
 # Jaime Rodriguez
-*###### Electrical Engineer*
+###### *Electrical Engineer*
