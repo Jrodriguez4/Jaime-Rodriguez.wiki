@@ -1,6 +1,7 @@
 # Jaime Rodriguez
 ###### *Electrical Engineer* 
+<body>
+    <img src="https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/368902.jpg" />
+</body>
+
 ![alt text](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/368902.jpg "Logo Title Text 3")
-<head>
-    <title>first page</title>
-</head>
