@@ -1,2 +1,2 @@
-# Jaime Rodriguez
+# Jaime Rodriguez![alt text](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/368902.jpg "Logo Title Text 1")
 ###### *Electrical Engineer*
