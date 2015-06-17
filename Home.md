@@ -1,8 +1,9 @@
 <body>
-    <img src="https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/368902.jpg" align="top"  width="125" height="188"  />
+    <img src="https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/368902.jpg" align=RIGHT width="150" height="225" />
 </body>
-#Jaime Rodriguez,
+<BR CLEAR=ALL>
+#Jaime Rodriguez
 ######*Electrical Engineer* 
-
+<BR CLEAR=ALL>
 
 *****
