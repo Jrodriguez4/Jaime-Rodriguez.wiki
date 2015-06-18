@@ -30,7 +30,8 @@ ____
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Digital Dash*
-![Dash](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Capstone/PICTURES/Poster3.tif)
+![Dash](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Capstone/PICTURES/Screen%20Shot%202015-06-17%20at%207.19.24%20PM.png)
+![Dash2](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Capstone/PICTURES/Screen%20Shot%202015-06-17%20at%207.19.50%20PM.png)
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Knock Lock*
