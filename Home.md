@@ -10,7 +10,7 @@
 
 </body>
 
-[[https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf"][HERE]]
+[[https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf][HERE]]
 
 
 
