@@ -12,14 +12,11 @@ You can find a link to my resume [Here](https://github.com/Jrodriguez4/Jaime-Rod
 
 <BR>
 
-<object data='https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf#' 
-        type='application/pdf' 
-        width='100%' 
-        height='100%'>
-
-<p>It appears your Web browser is not configured to display PDF files. 
-No worries, just <a href='https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf'>click here to download the PDF file.</a></p>
-</object>
+<div id="https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf">
+  <object width="400" height="500" type="application/pdf" data="/my_pdf.pdf?#zoom=85&scrollbar=0&toolbar=0&navpanes=0" id="pdf_content">
+    <p>Insert your error message here, if the PDF cannot be displayed.</p>
+  </object>
+</div>
 
 <BR>
 <BR>
