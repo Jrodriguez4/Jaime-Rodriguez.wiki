@@ -8,7 +8,7 @@
  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; This wiki was created to showcase some of the projects that I have recently built and been apart of in my school, currently I am working towards my undergraduate degree in electrical engineering with a emphasis in Analog/RF at Portland State University , I also hope to continue on towards graduate school as well. 
   </p>
 </body>
-You can find a link to my resume [Here](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf)
+### You can find a link to my resume [Here](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf)
 
 <BR>
 
