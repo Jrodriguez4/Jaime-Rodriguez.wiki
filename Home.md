@@ -2,7 +2,7 @@
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Electrical Engineer*
 
 <body>
-<img src="https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/368902.jpg" align=RIGHT width="150" height="225" />
+<img src="https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/368902.jpg" align=RIGHT width="150" height="225" alt="jaime4@pdx.edu"/>
 <h5>Abstract:</h5>
    <p>
  &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; This wiki was created to showcase some of the projects that I have recently built and been apart of in my school, currently I am working towards my undergraduate degree in electrical engineering with a emphasis in Analog/RF at Portland State University , I also hope to continue on towards graduate school as well. 
