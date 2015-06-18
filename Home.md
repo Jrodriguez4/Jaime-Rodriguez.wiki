@@ -14,4 +14,20 @@ You can find a link to my resume [Here](https://github.com/Jrodriguez4/Jaime-Rod
 <BR clear all>
 #*Projects*
 ____
-###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp * Phase Lock Loop
+
+###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Phase Lock Loop*
+____
+
+###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Clear Resin Amplifier*
+____
+
+###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Bamboo Sunglasses*
+____
+
+###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Digital Dash*
+____
+
+###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Knock Lock*
+
+
+
