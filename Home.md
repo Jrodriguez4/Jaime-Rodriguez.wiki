@@ -9,6 +9,18 @@
   </p>
 </body>
 You can find a link to my resume [Here](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf)
+
+var pdfWriter = require('../hummus').createWriter('./output/PDFCopyingContextTest.PDF');
+
+var copyingContext = pdfWriter.createPDFCopyingContext('./TestMaterials/BasicTIFFImagesTest.PDF');
+copyingContext.appendPDFPageFromPDF(1);
+copyingContext.appendPDFPageFromPDF(18);
+copyingContext.appendPDFPageFromPDF(4);
+
+pdfWriter.end();
+
+console.log('done - ok');
+
 <BR>
 <BR>
 *****
