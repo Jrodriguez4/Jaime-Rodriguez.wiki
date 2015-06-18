@@ -12,4 +12,4 @@
 <BR>
 *****
 #Resume
-A [[https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2014.docx][HERE.]]
+A [Stuff](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2014.docx)
