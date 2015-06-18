@@ -9,9 +9,7 @@
   </p>
 
 </body>
-
-[[https://github.com/Jrodriguez4/Jaime-Rodriguez/tree/master/Resumes/EE%20professional][HERE]]
-
-
-
+<BR>
 *****
+#resume
+A [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/FinalDesign/PrototypeBOM.xlsx][bill of materials]] 
