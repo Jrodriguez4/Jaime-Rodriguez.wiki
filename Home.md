@@ -16,6 +16,8 @@ You can find a link to my resume [Here](https://github.com/Jrodriguez4/Jaime-Rod
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Phase Lock Loop*
+![PLL Tin Can](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/ECE323/20150610_115925.jpg)
+![PLL open hood](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/ECE323/20150610_175639.jpg)
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Clear Resin Amplifier*
