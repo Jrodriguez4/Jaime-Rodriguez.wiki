@@ -11,5 +11,5 @@
 </body>
 <BR>
 *****
-#resume
-A [[https://github.com/noahterickson/DigitalDash/blob/master/Hardware/FinalDesign/PrototypeBOM.xlsx][bill of materials]] 
+#Resume
+A 
