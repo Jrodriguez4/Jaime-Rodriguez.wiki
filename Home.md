@@ -27,6 +27,7 @@ ____
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Bamboo Sunglasses*
+[Screenshot](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Glasses/Screen%20Shot%202015-06-17%20at%207.24.56%20PM.png)
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Digital Dash*
@@ -37,5 +38,9 @@ ____
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Knock Lock*
 ![Knock Box](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/411%20Project/nocLock/Graphics/Green_nocLock.JPG)
 
+____
+
+###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *LaserCut Projects*
+![Guitar](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Guitar/Screen%20Shot%202015-06-17%20at%207.28.25%20PM.png)
 
 
