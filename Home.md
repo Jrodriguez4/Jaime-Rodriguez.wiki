@@ -27,7 +27,7 @@ ____
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Bamboo Sunglasses*
-[Screenshot](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Glasses/Screen%20Shot%202015-06-17%20at%207.24.56%20PM.png)
+![Glasses](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Glasses/Screen%20Shot%202015-06-17%20at%207.24.56%20PM.png)
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Digital Dash*
