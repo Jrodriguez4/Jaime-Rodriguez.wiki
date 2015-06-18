@@ -21,6 +21,8 @@ ____
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Clear Resin Amplifier*
+![Resin Amp](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Resin%20Amp/20150420_161431.jpg)
+![Lights off](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Resin%20Amp/20150419_223024.jpg)
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Bamboo Sunglasses*
