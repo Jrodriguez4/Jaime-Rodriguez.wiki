@@ -11,14 +11,21 @@
 You can find a link to my resume [Here](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf)
 
 <BR>
-<object data='https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf#' 
-        type='application/pdf' 
-        width='100%' 
-        height='100%'>
+<script type='text/javascript'>
 
-<p>It appears your Web browser is not configured to display PDF files. 
-No worries, just <a href='https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf'>click here to download the PDF file.</a></p>
-</object>
+  function embedPDF(){
+
+    var myPDF = new PDFObject({ 
+
+      url: 'https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf'
+
+    }).embed();  
+
+  }
+
+  window.onload = embedPDF; //Feel free to replace window.onload if needed.
+
+</script>
 
 
 
