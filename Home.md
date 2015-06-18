@@ -14,8 +14,8 @@
 
 
 
-`<object data="https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf" type="application/pdf" width="300" height="500">
-</object>`
+`<object data="https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf" type="application/pdf" width="300" height="500">`
+`</object>`
 
 <BR>
 *****
