@@ -1,0 +1,1 @@
+After recently breaking my glasses and just having spent my money on an oscilloscope, i was looking for a cheap alternative to recovering my vision, i decided to create some new frames using the school laser cutter so I came up with solution. 
