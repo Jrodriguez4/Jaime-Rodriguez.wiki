@@ -30,6 +30,7 @@ ____
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Digital Dash*
+![Dash](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Projects/Capstone/PICTURES/Poster3.tif)
 ____
 
 ###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Knock Lock*
