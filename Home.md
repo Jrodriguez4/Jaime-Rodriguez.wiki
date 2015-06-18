@@ -1,5 +1,5 @@
 #Jaime Rodriguez 
-###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Electrical Engineer*
+###### &nbsp; &nbsp; &nbsp;*Electrical Engineer*
 
 <body>
 <img src="https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/368902.jpg" align=RIGHT width="150" height="225" alt="jaime4@pdx.edu"/>
