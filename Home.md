@@ -10,16 +10,16 @@
 </body>
 You can find a link to my resume [Here](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf)
 
-var pdfWriter = require('../hummus').createWriter('./output/PDFCopyingContextTest.PDF');
+<object data='https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf#' 
+        type='application/pdf' 
+        width='100%' 
+        height='100%'>
 
-var copyingContext = pdfWriter.createPDFCopyingContext('./TestMaterials/BasicTIFFImagesTest.PDF');
-copyingContext.appendPDFPageFromPDF(1);
-copyingContext.appendPDFPageFromPDF(18);
-copyingContext.appendPDFPageFromPDF(4);
+<p>It appears your Web browser is not configured to display PDF files. 
+No worries, just <a href='https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf'>click here to download the PDF file.</a></p>
+</object>
 
-pdfWriter.end();
 
-console.log('done - ok');
 
 <BR>
 <BR>
