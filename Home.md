@@ -12,7 +12,7 @@ You can find a link to my resume [Here](https://github.com/Jrodriguez4/Jaime-Rod
 
 <BR>
 
-<object data='https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf' 
+<object data='https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/Resumes/EE%20professional/EE%20Resume-2015(no%20cover).pdf#' 
         type='application/pdf' 
         width='100%' 
         height='100%'>
