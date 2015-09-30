@@ -18,7 +18,7 @@
 #*Projects*
 ____
 
-###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; *Phase Lock Loop*
+###### &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; [*Phase Lock Loop*](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/ECE323/PLL%20Report.pdf)
 ![PLL Tin Can](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/ECE323/20150610_115925.jpg)
 ![PLL open hood](https://github.com/Jrodriguez4/Jaime-Rodriguez/blob/master/ECE323/20150610_175639.jpg)
 ____
